@@ -1,0 +1,12 @@
+[package]
+name = "example-bin"
+description = "Example binary crate."
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+example-lib = { path = "../../lib/example-lib" }

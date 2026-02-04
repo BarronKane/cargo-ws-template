@@ -1,0 +1,12 @@
+[package]
+name = "example-lib"
+description = "Example library crate."
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lib]
+crate-type = ["lib", "dylib"]
