@@ -1,4 +1,4 @@
-# Rust Workspace Template
+# Cargo Workspace Template
 
 This repository is a minimal Cargo workspace layout intended for use with cargo-generate.
 
